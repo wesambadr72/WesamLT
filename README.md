@@ -8,5 +8,18 @@ A minimalistic link hub to connect with me across various platforms.
 - Responsive layout for mobile and desktop.
 
 ## 🛠️ Tech Stack
-- HTML
-- CSS
+- React
+- Vite
+- Tailwind CSS
+
+## 🚀 Getting Started
+```bash
+npm install
+npm run dev
+```
+
+## 🏗️ Build
+```bash
+npm run build
+npm run preview
+```
