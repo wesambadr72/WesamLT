@@ -51,12 +51,12 @@ const LINKS = [
 
 function App() {
   return (
-    <div className="relative flex min-h-screen flex-col items-center justify-center bg-black">
+    <div className="relative flex min-h-screen flex-col items-center justify-center bg-[#0f172a]">
       <div className="fixed inset-0 z-0 w-full h-full">
         <PixelBlast
           variant="square"
           pixelSize={4}
-          color="#FFFFFF"
+          color="#ff8a00"
           patternScale={2}
           patternDensity={1}
           pixelSizeJitter={0}
@@ -76,11 +76,11 @@ function App() {
         <div className="relative z-10 w-105 max-w-[90vw] flex flex-col items-center gap-6 rounded-2xl border border-white/20 bg-white/5 p-8 backdrop-blur-xl shadow-[0_8px_32px_0_rgba(0,0,0,0.27)]">
         <div className="flex flex-col items-center gap-4">
           <img
-            src="/images/FirstLogov2.png"
+            src="/images/favicon.jpg"
             alt="Logo"
-            className="h-24 w-24 rounded-[0_20px_0_20px] border-2 border-white shadow-[0_0_10px_rgba(255,255,255,0.5)]"
+            className="h-24 w-24 rounded-[0_20px_0_20px] border-2 border-[#ff8a00] shadow-[0_0_10px_rgba(25,138,0,0.5)]"
           />
-          <h1 className="text-center font-poppins text-3xl text-white italic">
+          <h1 className="text-center font-poppins text-3xl text-[#fff8f0] ">
             Wesam&apos;s Links
           </h1>
         </div>
