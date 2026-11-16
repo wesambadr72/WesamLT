@@ -1,4 +1,4 @@
-function LinkButton({ href, label, icon, iconClassName = 'mr-2' }) {
+function LinkButton({ href, label, icon, iconClassName = 'me-2' }) {
   return (
     <a
       href={href}
