@@ -92,7 +92,7 @@ const PROJECTS = [
     category: 'Web',
     categoryAr: 'ويب',
     href: 'https://hockeyarab.online',
-    image: '/images/hockeyarab.jpg',
+    image: '/images/hockeyarab.webp',
   },
   {
     id: 'Red Sizzle',
@@ -140,7 +140,7 @@ const PROJECTS = [
     category: 'Dashboard',
     categoryAr: 'لوحة تحكم',
     href: 'https://geodashboard.pages.dev/',
-    image: '/images/geodashboard.jpg',
+    image: '/images/geodashboard.webp',
   },
   {
     id: 'RMZ',
@@ -153,7 +153,7 @@ const PROJECTS = [
     category: 'Web Menu',
     categoryAr: 'منيو رقمي',
     href: 'http://rmz-cafe.web.app/',
-    image: '/images/rmz.jpg',
+    image: '/images/rmz.webp',
   },
   {
     id: 'aira',
@@ -166,7 +166,7 @@ const PROJECTS = [
     category: 'AI Web',
     categoryAr: 'ويب بالذكاء الاصطناعي',
     href: 'https://aira-front-three.vercel.app/',
-    image: '/images/aira.jpg',
+    image: '/images/aira.webp',
   },
   {
     id: 'BunkerModel',
@@ -177,7 +177,7 @@ const PROJECTS = [
     category: 'Computer Vision',
     categoryAr: 'رؤية حاسوبية',
     href: 'https://github.com/wesambadr72/BunkerModel',
-    image: '/images/bunker.jpg',
+    image: '/images/bunker.webp',
   },
   {
     id: 'OWLCAB',
@@ -190,7 +190,7 @@ const PROJECTS = [
     category: 'AI Bot',
     categoryAr: 'بوت ذكاء اصطناعي',
     href: 'https://t.me/owlcab',
-    image: '/images/owl.jpg',
+    image: '/images/owl.webp',
   },
 ]
 
